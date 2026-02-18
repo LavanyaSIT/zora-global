@@ -1,0 +1,145 @@
+.it-container {
+  position: relative;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #0f0c29, #1a1a40, #000);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  overflow: hidden;
+}
+
+/* ===== GLOW EFFECTS ===== */
+
+.it-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(180px);
+  opacity: 0.4;
+  animation: float 15s infinite alternate ease-in-out;
+}
+
+.glow-left {
+  background: #a855f7;
+  top: -150px;
+  left: -150px;
+}
+
+.glow-right {
+  background: #3b82f6;
+  bottom: -150px;
+  right: -150px;
+}
+
+@keyframes float {
+  from { transform: translateY(0px); }
+  to { transform: translateY(80px); }
+}
+
+/* ===== HERO ===== */
+
+.it-hero {
+  text-align: center;
+  padding: 150px 20px 100px;
+  position: relative;
+  z-index: 2;
+}
+
+.it-hero h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+.it-hero span {
+  background: linear-gradient(90deg, #a855f7, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.it-hero p {
+  margin-top: 25px;
+  font-size: 1.2rem;
+  color: #d1d5db;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ===== GRID ===== */
+
+.it-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 50px;
+  padding: 100px 10%;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== CARD ===== */
+
+.it-card {
+  position: relative;
+  padding: 50px 35px;
+  border-radius: 25px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(25px);
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: all 0.4s ease;
+  overflow: hidden;
+}
+
+.it-card:hover {
+  transform: translateY(-20px) scale(1.05);
+  box-shadow: 0 30px 80px rgba(59, 130, 246, 0.3);
+}
+
+/* Animated Gradient Border */
+.it-card::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 25px;
+  padding: 2px;
+  background: linear-gradient(45deg, #a855f7, #3b82f6, #a855f7);
+  background-size: 300% 300%;
+  animation: borderGlow 6s linear infinite;
+  -webkit-mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+@keyframes borderGlow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+.it-icon {
+  font-size: 45px;
+  margin-bottom: 25px;
+  color: #a855f7;
+}
+
+.it-card h3 {
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+}
+
+.it-card p {
+  font-size: 1rem;
+  color: #d1d5db;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+  .it-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .it-grid {
+    padding: 60px 20px;
+  }
+}

@@ -1,0 +1,48 @@
+.chat-toggle {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #7c3aed;
+  padding: 15px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.chat-window {
+  position: fixed;
+  bottom: 90px;
+  right: 30px;
+  width: 300px;
+  background: #1e1b4b;
+  border-radius: 15px;
+  padding: 15px;
+}
+
+.chat-messages {
+  height: 200px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+.bot {
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.user {
+  text-align: right;
+  margin-bottom: 8px;
+}
+
+.chat-input {
+  display: flex;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 5px;
+}
+
+.chat-input button {
+  padding: 5px 10px;
+}

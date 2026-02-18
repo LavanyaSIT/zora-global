@@ -1,0 +1,39 @@
+.booking-container {
+  min-height: 100vh;
+  padding: 140px 10% 80px;
+  background: radial-gradient(circle at top left, #1e1b4b, #0f172a 70%);
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.booking-content {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.booking-content h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.booking-content span {
+  background: linear-gradient(90deg, #a855f7, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.booking-content p {
+  font-size: 1.1rem;
+  color: #cbd5e1;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.booking-frame {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 25px;
+  backdrop-filter: blur(20px);
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+}
